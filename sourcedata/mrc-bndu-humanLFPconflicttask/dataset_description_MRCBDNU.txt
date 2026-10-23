@@ -1,0 +1,30 @@
+TITLE : Human LFP recordings from STN during sequential conflict task
+
+CREATORS: 
+Rafal Bogacz (concept,design,analysis,funding),
+Vladimir Litvak (concept,design,analysis,data collection),
+Ashwini Oswal, Simon Little, David Pedrosa, Damian Herz, Viswas Dayal (clinical support of patient recordings)
+E. Zita Patai (analysis, dataset)
+
+COPYRIGHT DATES: 2015-2020
+
+LICENSE: CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+
+DESCRIPTION: LFP recordings from human subthalamic nucleus, filtered for beta and theta band oscillations, epoched around cue stimulus presentation, in a sequential decision making paradigm. STN-LFP signals recorded referenced to a common cephalic reference (right mastoid). Additional source files, with raw LFP for STN and raw source-reconstructed time courses from MEG source signals. Continuous data were downsampled at 150Hz, bandpass filtered 48-52 Hz, and then MEG signals were beamformed using LCMV and significant vertices extracted based on sensor level results, finally epoched around cue presentation. 
+
+See: https://www.biorxiv.org/content/10.1101/2020.06.09.141713v1 for description of the task and detailed methods.
+
+Corresponding analysis scripts at: https://github.com/zits69/MOUSE_LFPMEG
+
+This is data for Figure 2 and Figure 4 in: https://www.biorxiv.org/content/10.1101/2020.06.09.141713v1
+
+FUNDING:
+    "MRC, UKRI: MC_UU_12024/5",
+    "MRC, UKRI: MC_UU_00003/1",
+    "BBSRC, UKRI: BB/S006338/1",
+    "Wellcome Trust 203147/Z/16/Z",
+    "MRC, UKRI: MR/K005464/1"
+
+PUBLISHER: University of Oxford
+
+PUBLISHED DATE: 06/2020 [day omitted in this copy]

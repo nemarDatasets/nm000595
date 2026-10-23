@@ -1,0 +1,46 @@
+{
+  "Name": "STN LFP epochs during a sequential conflict task (Patai, Litvak, Bogacz et al.; MRC BNDU) - private NEMAR copy, derivative",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Rafal Bogacz",
+    "Vladimir Litvak",
+    "Ashwini Oswal",
+    "Simon Little",
+    "David Pedrosa",
+    "Damian Herz",
+    "Viswas Dayal",
+    "E. Zita Patai"
+  ],
+  "HowToAcknowledge": "Cite the MRC BNDU record doi:10.5287/bodleian:DEj58DYPb and Patai EZ et al., bioRxiv doi:10.1101/2020.06.09.141713 (and its journal version).",
+  "Funding": [
+    "MRC, UKRI: MC_UU_12024/5",
+    "MRC, UKRI: MC_UU_00003/1",
+    "BBSRC, UKRI: BB/S006338/1",
+    "Wellcome Trust 203147/Z/16/Z",
+    "MRC, UKRI: MR/K005464/1"
+  ],
+  "ReferencesAndLinks": [
+    "https://data.mrc.ox.ac.uk/data-set/human-lfp-recordings-stn-during-sequential-conflict-task",
+    "https://doi.org/10.5287/bodleian:DEj58DYPb",
+    "https://www.biorxiv.org/content/10.1101/2020.06.09.141713v1",
+    "https://github.com/zits69/MOUSE_LFPMEG"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5287/bodleian:DEj58DYPb",
+      "URL": "https://data.mrc.ox.ac.uk/data-set/human-lfp-recordings-stn-during-sequential-conflict-task"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' FieldTrip pipeline",
+      "Description": "Downsampled to 150 Hz, 48-52 Hz band-stop, MEG LCMV beamforming, epoched around the cue; beta/theta band signals (release description)."
+    },
+    {
+      "Name": "dep1023d_conv.py",
+      "Description": "STN channels of each release array: trials concatenated into BrainVision float32 runs; release MAT files kept in sourcedata/. Code in code/."
+    }
+  ]
+}

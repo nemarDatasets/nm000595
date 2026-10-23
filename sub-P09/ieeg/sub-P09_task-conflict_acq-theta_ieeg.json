@@ -1,0 +1,20 @@
+{
+  "TaskName": "conflict",
+  "TaskDescription": "Sequential conflict (decision) task with visual cues (Patai et al.; bioRxiv 10.1101/2020.06.09.141713); epochs around cue presentation",
+  "SamplingFrequency": 20.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "ThetaBandFilter": {
+      "Description": "theta-band filtering as released (parameters not stated in the release)"
+    }
+  },
+  "iEEGReference": "STN-LFP recorded against a common cephalic reference (right mastoid) per the release description; channel labels indicate bipolar pairs of neighbouring contacts",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "bilateral subthalamic nucleus DBS electrodes, externalised leads (MRC BNDU / Patai et al.)",
+  "DBSChannelCount": 6,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "RecordingType": "epoched",
+  "EpochLength": 1.35,
+  "RecordingDuration": 2448.9
+}

@@ -1,0 +1,32 @@
+{
+ "mode": "mrc",
+ "runs": 39,
+ "subjects": [
+  "sub-P01",
+  "sub-P02",
+  "sub-P03",
+  "sub-P04",
+  "sub-P05",
+  "sub-P06",
+  "sub-P07",
+  "sub-P08",
+  "sub-P09",
+  "sub-P10",
+  "sub-P11",
+  "sub-P12",
+  "sub-P13"
+ ],
+ "n_subjects": 13,
+ "hours": 7.593003703703705,
+ "rt_all": true,
+ "sourcedata_identical_after_header": true,
+ "n_values_not_float32_exact": 0,
+ "hours_broadband": 7.593003703703705,
+ "hours_beta": 5.108250000000001,
+ "hours_theta": 5.108250000000001,
+ "n_trials": 13622,
+ "views_trial_aligned": true,
+ "max_rel_err_f32": 0.0,
+ "quantized_runs": 0,
+ "runs_checked_quantum": 39
+}

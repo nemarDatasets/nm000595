@@ -1,0 +1,32 @@
+{
+  "trial_type": {
+    "Levels": {
+      "epoch": "one release epoch (trial)",
+      "cue_onset": "time zero of the epoch (release time vector = 0): cue presentation"
+    }
+  },
+  "epoch": {
+    "Description": "1-based index of the epoch in the release array (first dimension of data.trial)"
+  },
+  "trialinfo": {
+    "Description": "release data.trialinfo value of the epoch (coding not documented in the release)"
+  },
+  "seq_trial": {
+    "Description": "release seq{i}.trial"
+  },
+  "seq": {
+    "Description": "release seq{i}.seq, digits joined"
+  },
+  "seq_ind": {
+    "Description": "release seq{i}.ind"
+  },
+  "response": {
+    "Description": "release seq{i}.resp (e.g. Left_correct)"
+  },
+  "in_release_bad_list": {
+    "Description": "1 when the epoch index is listed in the release variable 'bad' of this file (meaning not documented); epochs are not removed"
+  },
+  "sample": {
+    "Description": "0-based sample in the concatenated run"
+  }
+}

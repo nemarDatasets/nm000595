@@ -1,0 +1,11 @@
+{
+  "release_id": {
+    "Description": "patient code in the release file names"
+  },
+  "n_trials": {
+    "Description": "number of cue-locked epochs"
+  },
+  "n_stn_channels": {
+    "Description": "number of STN LFP channels released"
+  }
+}
