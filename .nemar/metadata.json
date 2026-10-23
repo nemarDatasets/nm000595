@@ -1,0 +1,111 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Rafal Bogacz": {},
+    "Vladimir Litvak": {},
+    "Ashwini Oswal": {},
+    "Simon Little": {},
+    "David Pedrosa": {},
+    "Damian Herz": {},
+    "Viswas Dayal": {},
+    "E. Zita Patai": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5287/bodleian:DEj58DYPb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000595",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000595",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2020.06.09.141713",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "MRC, UKRI",
+      "award_number": "MC_UU_12024/5"
+    },
+    {
+      "funder_name": "MRC, UKRI",
+      "award_number": "MC_UU_00003/1"
+    },
+    {
+      "funder_name": "BBSRC, UKRI",
+      "award_number": "BB/S006338/1"
+    },
+    {
+      "funder_name": "Wellcome Trust",
+      "award_number": "203147/Z/16/Z"
+    },
+    {
+      "funder_name": "MRC, UKRI",
+      "award_number": "MR/K005464/1"
+    }
+  ],
+  "title": "STN LFP epochs during a sequential conflict task (Patai, Litvak, Bogacz et al.; MRC BNDU) - private NEMAR copy, derivative",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "340 MB (118 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Epoched local field potential (LFP) recordings from the subthalamic nucleus (STN) of 13 Parkinson's disease patients with deep brain stimulation electrodes, performing a sequential conflict decision-making task. The dataset contains 13,622 cue-locked epochs in broadband, beta-band and theta-band views. It is a BIDS derivative of the MRC BNDU Data Sharing Platform release, with the release MAT files retained as source data.",
+  "methods_description": "STN LFP was recorded referenced to the right mastoid. Continuous data were downsampled to 150 Hz, filtered at 48-52 Hz for line noise, and epoched around cue presentation. MEG signals were beamformed with LCMV. Beta and theta band-filtered versions were produced at 20 Hz. Epochs were concatenated per patient into BrainVision float32 runs.",
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "conflict task"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
+  "source_hash": "85b6eda57e7ebcf6a92e32da16f27d9a6f4a68abac67d9287cf04947be7cfba9"
+}
