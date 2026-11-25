@@ -1,8 +1,15 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Subthalamic nucleus local field potential epochs during a sequential conflict task",
+  "description": "Cue-locked epochs of local field potentials recorded from the subthalamic nucleus of 13 patients with deep brain stimulation electrodes performing a sequential conflict decision-making task. The derivative dataset provides broadband, beta-band and theta-band views of 13,622 epochs, with trial metadata in events files. It is a BIDS conversion of the MRC BNDU Data Sharing Platform release, which accompanies a study of conflict detection and cortico-subthalamic beta coherence.",
+  "methods_description": "STN LFP was recorded referenced to the right mastoid. Continuous data were downsampled to 150 Hz, band-stop filtered at 48-52 Hz for line noise (described as 'bandpass' in the original release text), and epoched around cue presentation (-1 to +1 s). Beta- and theta-band filtered versions were also provided. MEG signals were LCMV-beamformed in the original release.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
   "authors": {
-    "Rafal Bogacz": {},
+    "Rafal Bogacz": {
+      "orcid": "0000-0002-8994-1661"
+    },
     "Vladimir Litvak": {},
     "Ashwini Oswal": {},
     "Simon Little": {},
@@ -11,6 +18,34 @@
     "Viswas Dayal": {},
     "E. Zita Patai": {}
   },
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "conflict detection"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "Beta Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001749"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5287/bodleian:DEj58DYPb",
@@ -30,7 +65,12 @@
     {
       "identifier": "10.1101/2020.06.09.141713",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1523/JNEUROSCI.0572-21.2022",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -55,14 +95,11 @@
       "award_number": "MR/K005464/1"
     }
   ],
-  "title": "Subthalamic nucleus local field potential epochs during a sequential conflict task",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "340 MB (118 files)"
   ],
@@ -70,42 +107,13 @@
     ".eeg",
     ".json",
     ".mat",
+    ".md",
     ".py",
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Epoched local field potential (LFP) recordings from the subthalamic nucleus (STN) of 13 Parkinson's disease patients with deep brain stimulation electrodes, performing a sequential conflict decision-making task. The dataset contains 13,622 cue-locked epochs in broadband, beta-band and theta-band views. It is a BIDS derivative of the MRC BNDU Data Sharing Platform release, with the release MAT files retained as source data.",
-  "methods_description": "STN LFP was recorded referenced to the right mastoid. Continuous data were downsampled to 150 Hz, filtered at 48-52 Hz for line noise, and epoched around cue presentation. MEG signals were beamformed with LCMV. Beta and theta band-filtered versions were produced at 20 Hz. Epochs were concatenated per patient into BrainVision float32 runs.",
-  "keywords": [
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
-      "term": "conflict task"
-    },
-    {
-      "term": "beta oscillations"
-    },
-    {
-      "term": "iEEG"
-    }
-  ],
-  "source_hash": "85b6eda57e7ebcf6a92e32da16f27d9a6f4a68abac67d9287cf04947be7cfba9"
+  "source_hash": "ad2bf691b2a9747fe780162c9a364965f4f273a48be735f7a7b6b05a14ec3cc7"
 }
