@@ -41,3 +41,7 @@ release order into one run per signal view (`RecordingType` = epoched), so runs 
 - Related: the continuous MEG of the same study (13 patients, task `mouse`) is OpenNeuro ds002908 "Human MEG recordings
   during sequential conflict task" (NEMAR mirror on002908). Its sidecars list no EEG/LFP channels (EEGChannelCount 0;
   the CTF channel list of sub-01 ses-1 has none), so the STN LFP here is not available there.
+
+## Ethics
+
+United Kingdom National Research Ethics Service (NRES) Committee for South Central Oxford (patients) and University College London Ethics Committee (controls); written informed consent (Patai et al. 2022, Journal of Neuroscience, doi:10.1523/JNEUROSCI.0572-21.2022, PMC9186803).
