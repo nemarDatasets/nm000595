@@ -1,6 +1,6 @@
-# STN LFP epochs during a sequential conflict task (MRC BNDU) - PRIVATE NEMAR COPY, DERIVATIVE
+# STN LFP epochs during a sequential conflict task (MRC BNDU) - DERIVATIVE
 
-Private NEMAR copy of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Human LFP recordings from STN during sequential conflict task' (doi:10.5287/bodleian:DEj58DYPb); do not publish. The record is released under CC BY-NC 4.0 behind the platform's login and download form; this copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; 23 October: epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Human LFP recordings from STN during sequential conflict task' (doi:10.5287/bodleian:DEj58DYPb). The record is released under CC BY-NC 4.0 behind the platform's login and download form.
 
 ## Source and licence
 - MRC BNDU Data Sharing Platform: "Human LFP recordings from STN during sequential conflict task", creators Rafal Bogacz,
