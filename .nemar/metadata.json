@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "Subthalamic nucleus local field potential epochs during a sequential conflict task",
-  "description": "Cue-locked epochs of local field potentials recorded from the subthalamic nucleus of 13 patients with deep brain stimulation electrodes performing a sequential conflict decision-making task. The derivative dataset provides broadband, beta-band and theta-band views of 13,622 epochs, with trial metadata in events files. It is a BIDS conversion of the MRC BNDU Data Sharing Platform release, which accompanies a study of conflict detection and cortico-subthalamic beta coherence.",
-  "methods_description": "STN LFP was recorded referenced to the right mastoid. Continuous data were downsampled to 150 Hz, band-stop filtered at 48-52 Hz for line noise (described as 'bandpass' in the original release text), and epoched around cue presentation (-1 to +1 s). Beta- and theta-band filtered versions were also provided. MEG signals were LCMV-beamformed in the original release.",
+  "pipeline_stage": "validated",
+  "title": "STN LFP epochs during a sequential conflict task (MRC BNDU) - DERIVATIVE",
+  "description": "Cue-locked epochs of local field potentials recorded from the subthalamic nucleus (STN) of 13 patients with deep brain stimulation electrodes performing a sequential conflict decision-making task. The release includes broadband STN LFP and beta- and theta-band filtered versions of 13,622 epochs, with trial metadata. This is a BIDS derivative conversion of the MRC BNDU Data Sharing Platform record, with the MEG source time courses retained only in the sourcedata.",
+  "methods_description": "STN LFPs were recorded against a common cephalic reference (right mastoid) alongside MEG. Continuous data were downsampled to 150 Hz and line noise at 48-52 Hz was removed. MEG signals were beamformed with LCMV and epoched around cue presentation. The LFPs were additionally filtered into beta and theta bands.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,17 +33,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "conflict detection"
-    },
-    {
       "term": "Decision Making",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
-      "term": "Beta Rhythm",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001749"
+      "term": "conflict"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "Parkinson's disease"
     }
   ],
   "related_identifiers": [
@@ -115,5 +116,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ad2bf691b2a9747fe780162c9a364965f4f273a48be735f7a7b6b05a14ec3cc7"
+  "source_hash": "d6a3108b088aba02946cab4e83ecbef194bec4dc5a6256453d1e8e84d06d2ed9"
 }
