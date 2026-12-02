@@ -44,7 +44,7 @@
       "Description": "STN channels of each release array: trials concatenated into BrainVision float32 runs; release MAT files kept in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "United Kingdom National Research Ethics Service (NRES) Committee for South Central Oxford (patients) and University College London Ethics Committee (controls); written informed consent (Patai et al. 2022, Journal of Neuroscience, doi:10.1523/JNEUROSCI.0572-21.2022, PMC9186803)."
   ]
