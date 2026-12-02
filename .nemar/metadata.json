@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "STN LFP epochs during a sequential conflict task (MRC BNDU) - DERIVATIVE",
-  "description": "Cue-locked epochs of local field potentials recorded from the subthalamic nucleus (STN) of 13 patients with deep brain stimulation electrodes performing a sequential conflict decision-making task. The release includes broadband STN LFP and beta- and theta-band filtered versions of 13,622 epochs, with trial metadata. This is a BIDS derivative conversion of the MRC BNDU Data Sharing Platform record, with the MEG source time courses retained only in the sourcedata.",
-  "methods_description": "STN LFPs were recorded against a common cephalic reference (right mastoid) alongside MEG. Continuous data were downsampled to 150 Hz and line noise at 48-52 Hz was removed. MEG signals were beamformed with LCMV and epoched around cue presentation. The LFPs were additionally filtered into beta and theta bands.",
+  "description": "Subthalamic nucleus (STN) local field potential epochs recorded from 13 patients with deep brain stimulation electrodes during a sequential conflict decision-making task. The derivative BIDS conversion contains 13,622 cue-locked epochs in broadband, beta-band and theta-band views. MEG source time courses remain in the sourcedata folder. The data support research on conflict detection and subthalamic oscillatory activity.",
+  "methods_description": "STN LFPs were recorded against a common cephalic reference (right mastoid) during a sequential decision task. Continuous data were downsampled to 150 Hz and line-noise filtered at 48-52 Hz. MEG signals were beamformed with LCMV, and all signals were epoched around cue presentation. Beta and theta band-filtered versions were also provided. Epochs were concatenated per patient into BrainVision float32 runs.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,7 +20,7 @@
   },
   "keywords": [
     {
-      "term": "local field potential"
+      "term": "local field potentials"
     },
     {
       "term": "Subthalamic Nucleus",
@@ -33,12 +33,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
-      "term": "conflict"
+      "term": "conflict detection"
     },
     {
       "term": "beta oscillations"
@@ -66,12 +61,12 @@
     {
       "identifier": "10.1101/2020.06.09.141713",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1523/JNEUROSCI.0572-21.2022",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -116,5 +111,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d6a3108b088aba02946cab4e83ecbef194bec4dc5a6256453d1e8e84d06d2ed9"
+  "source_hash": "010dec27620e70a9b2fce7b02af6699719143921b68443d770156abb0107c680"
 }
