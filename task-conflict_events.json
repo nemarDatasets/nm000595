@@ -3,7 +3,9 @@
     "Levels": {
       "epoch": "one release epoch (trial)",
       "cue_onset": "time zero of the epoch (release time vector = 0): cue presentation"
-    }
+    },
+    "LongName": "Event category",
+    "Description": "Primary categorisation of each event: the name or label of the event as stored in the source marker or annotation."
   },
   "epoch": {
     "Description": "1-based index of the epoch in the release array (first dimension of data.trial)"
@@ -27,6 +29,17 @@
     "Description": "1 when the epoch index is listed in the release variable 'bad' of this file (meaning not documented); epochs are not removed"
   },
   "sample": {
-    "Description": "0-based sample in the concatenated run"
+    "Description": "0-based sample in the concatenated run",
+    "LongName": "Event sample"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
   }
 }

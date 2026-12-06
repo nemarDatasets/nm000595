@@ -1,3 +1,6 @@
+1.0.4 2026-12-06
+  - events.json: column descriptions added (enrich_events).
+
 1.0.3 2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.
