@@ -1,11 +1,11 @@
-# STN LFP epochs during a sequential conflict task (MRC BNDU) - DERIVATIVE
+# Human LFP recordings from STN during sequential conflict task
 
-NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Human LFP recordings from STN during sequential conflict task' (doi:10.5287/bodleian:DEj58DYPb). The record is released under CC BY-NC 4.0 behind the platform's login and download form.
+Derivative BIDS release (filtered and cue-epoched STN LFP) converted from the MRC BNDU Data Sharing Platform (University of Oxford) record 'Human LFP recordings from STN during sequential conflict task' (doi:10.5287/bodleian:DEj58DYPb). The record is released under CC BY-NC 4.0 behind the platform's login and download form.
 
 
 ## Citation and contact
 
-Rafal Bogacz, Vladimir Litvak, Ashwini Oswal, Simon Little, David Pedrosa, Damian Herz, Viswas Dayal, E. Zita Patai. "STN LFP epochs during a sequential conflict task (MRC BNDU) - DERIVATIVE". https://data.mrc.ox.ac.uk/data-set/human-lfp-recordings-stn-during-sequential-conflict-task. This deposit is a signal-identical BIDS conversion of that release.
+Rafal Bogacz, Vladimir Litvak, Ashwini Oswal, Simon Little, David Pedrosa, Damian Herz, Viswas Dayal, E. Zita Patai. "Human LFP recordings from STN during sequential conflict task". https://data.mrc.ox.ac.uk/data-set/human-lfp-recordings-stn-during-sequential-conflict-task.
 
 ## Source and licence
 - MRC BNDU Data Sharing Platform: "Human LFP recordings from STN during sequential conflict task", creators Rafal Bogacz,
@@ -58,4 +58,4 @@ United Kingdom National Research Ethics Service (NRES) Committee for South Centr
 
 ## At a glance
 
-- 13 participant(s); task(s): conflict (conversion is signal-identical).
+- 13 participant(s); task(s): conflict.

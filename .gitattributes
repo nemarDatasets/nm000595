@@ -1,0 +1,15 @@
+* annex.largefiles=(largerthan=50mb)
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.txt annex.largefiles=nothing
+*.md annex.largefiles=nothing
+*.html annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE* annex.largefiles=nothing
+.bidsignore annex.largefiles=nothing
+dataset_description.json annex.largefiles=nothing
+participants.* annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing

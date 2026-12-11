@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "STN LFP epochs during a sequential conflict task (MRC BNDU) - DERIVATIVE",
+  "title": "Human LFP recordings from STN during sequential conflict task",
   "description": "Local field potential (LFP) recordings from the subthalamic nucleus (STN) of 13 patients with deep brain stimulation electrodes performing a sequential conflict decision task. The BIDS derivative contains 13,622 cue-locked epochs in broadband, beta-band and theta-band views. It is a signal-identical conversion of the MRC BNDU Data Sharing Platform release, with the original MAT files kept as source data.",
   "methods_description": "STN-LFP signals were recorded against a common cephalic reference (right mastoid) during a sequential decision-making paradigm. Continuous data were downsampled to 150 Hz and filtered with a 48-52 Hz band-stop (notch) filter for line-noise removal, then epoched around cue presentation. Simultaneous MEG signals were source-reconstructed with LCMV beamforming in the original release; these MEG source time courses are not included as channels in this derivative and are kept only in the original MAT files under sourcedata. Beta and theta band-filtered versions of the epochs are also provided.",
   "license": "CC-BY-NC-4.0",
