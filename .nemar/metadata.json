@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human LFP recordings from STN during sequential conflict task",
-  "description": "Local field potential (LFP) recordings from the subthalamic nucleus (STN) of 13 patients with deep brain stimulation electrodes performing a sequential conflict decision task. The BIDS derivative contains 13,622 cue-locked epochs in broadband, beta-band and theta-band views. It is a signal-identical conversion of the MRC BNDU Data Sharing Platform release, with the original MAT files kept as source data.",
-  "methods_description": "STN-LFP signals were recorded against a common cephalic reference (right mastoid) during a sequential decision-making paradigm. Continuous data were downsampled to 150 Hz and filtered with a 48-52 Hz band-stop (notch) filter for line-noise removal, then epoched around cue presentation. Simultaneous MEG signals were source-reconstructed with LCMV beamforming in the original release; these MEG source time courses are not included as channels in this derivative and are kept only in the original MAT files under sourcedata. Beta and theta band-filtered versions of the epochs are also provided.",
+  "description": "Subthalamic nucleus (STN) local field potential recordings from 13 patients performing a sequential decision-making task with conflict. This derivative BIDS release contains cue-locked epochs (13,622 in total) in broadband, beta-band and theta-band views. It was converted from the MRC BNDU Data Sharing Platform record. The original MEG source time courses are kept in sourcedata.",
+  "methods_description": "STN LFPs were recorded referenced to the right mastoid (common cephalic reference). Continuous data were downsampled to 150 Hz and filtered at 48-52 Hz for line-noise removal (the source text says 'bandpass filtered 48-52 Hz', but this is presumably a band-stop filter). MEG signals were beamformed with LCMV. Data were then epoched around cue presentation, and beta and theta band-filtered versions were derived. Epochs were converted to BrainVision float32 files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,19 +38,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
-      "term": "conflict detection"
+      "term": "conflict task"
     },
     {
       "term": "beta oscillations"
-    },
-    {
-      "term": "theta oscillations"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "Parkinson's disease"
     }
   ],
   "related_identifiers": [
@@ -112,6 +103,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -122,5 +114,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "510c3d4a11d98da3f2615f7854130a36631f2bb3ee9f0cc1926b08a50b2ee4ba"
+  "source_hash": "c7e0e2c32abd0d4cd33cb3df37d624333ae7094d83be242c62f74aa603da3329"
 }
