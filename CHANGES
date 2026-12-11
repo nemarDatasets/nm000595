@@ -1,3 +1,7 @@
+1.0.6 2026-12-11
+  - Unannexed all BrainVision .vhdr headers and NeuralReport files into regular Git (100644) per .gitattributes while preserving S3 annex history, verified Name "Human LFP recordings from STN during sequential conflict task", DOI 10.5287/bodleian:DEj58DYPb (Version 1), and screened sourcedata MATs.
+  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-12-11
   - Updated dataset_description.json Name and README heading/citation to exact MRC BNDU source title "Human LFP recordings from STN during sequential conflict task" (DOI 10.5287/bodleian:DEj58DYPb, Version 1) while preserving derivative (`DatasetType`: derivative) and cue-locked epoch scope.
   - Removed inaccurate unchanged-signal boilerplate from README, added .gitattributes, and generated sanitized derivatives/neuralreport/ QC summary.

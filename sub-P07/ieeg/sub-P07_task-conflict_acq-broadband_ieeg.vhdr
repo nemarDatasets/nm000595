@@ -1,1 +1,22 @@
-/annex/objects/SHA256E-s600--93e1332b52e643eb5283d58754cb2a6cb98a5852780ea7455757bef1b82f6163.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; dep1023d_conv.py: MRC BNDU humanLFPconflicttask SOURCE/P07_raw_source_timecourse.mat STN channels, trials concatenated
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-P07_task-conflict_acq-broadband_ieeg.eeg
+MarkerFile=sub-P07_task-conflict_acq-broadband_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=6
+SamplingInterval=6666.666666666667
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=STN_R01,,1.0,n/a
+Ch2=STN_R12,,1.0,n/a
+Ch3=STN_R23,,1.0,n/a
+Ch4=STN_L01,,1.0,n/a
+Ch5=STN_L12,,1.0,n/a
+Ch6=STN_L23,,1.0,n/a

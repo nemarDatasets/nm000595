@@ -1,1 +1,21 @@
-/annex/objects/SHA256E-s555--42d27c004e23f0f15806c15f4f73b007fdcd9e89004c75d5649ba204be779003.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; dep1023d_conv.py: MRC BNDU humanLFPconflicttask THETA_LFP/P08_allchans_cue.mat STN channels, trials concatenated
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-P08_task-conflict_acq-theta_ieeg.eeg
+MarkerFile=sub-P08_task-conflict_acq-theta_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=5
+SamplingInterval=50000.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=STN_R12,,1.0,n/a
+Ch2=STN_R23,,1.0,n/a
+Ch3=STN_L01,,1.0,n/a
+Ch4=STN_L12,,1.0,n/a
+Ch5=STN_L23,,1.0,n/a
