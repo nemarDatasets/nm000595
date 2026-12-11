@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Human LFP recordings from STN during sequential conflict task",
-  "description": "Derivative BIDS release of local field potential (LFP) recordings from the subthalamic nucleus (STN) of 13 patients performing a sequential decision-making task with conflict. The release contains 13,622 cue-locked epochs in broadband, beta-band and theta-band views. It was converted from the MRC BNDU Data Sharing Platform record. MEG source time courses are retained only in the source data files.",
-  "methods_description": "STN LFPs were recorded against a common cephalic reference (right mastoid) during a sequential conflict task. Continuous data were downsampled to 150 Hz, line noise at 48-52 Hz was removed, and the data were epoched around cue presentation. In the original source data, MEG signals were beamformed with LCMV; these MEG source time courses are retained only in the source data files and are not part of the iEEG channels of this release. Beta- and theta-band filtered versions were also produced.",
+  "description": "Derivative BIDS release of local field potential (LFP) recordings from the subthalamic nucleus (STN) of 13 patients performing a sequential conflict decision-making task. The data comprise 13,622 cue-locked epochs in broadband, beta-band and theta-band views. They were converted from the MRC BNDU Data Sharing Platform record, and the study examines conflict detection and cortico-subthalamic beta oscillations.",
+  "methods_description": "STN LFPs were recorded with a common cephalic reference (right mastoid). Continuous data were downsampled to 150 Hz and line-noise filtered at 48-52 Hz, then epoched around cue presentation. Beta and theta band-filtered versions of the epochs are also provided. Simultaneously recorded MEG source time courses (LCMV beamformed) are kept only in the source MAT files under sourcedata and are not part of the released iEEG channels.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,18 +33,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
       "term": "conflict detection"
     },
     {
       "term": "beta oscillations"
     },
     {
-      "term": "Parkinson's disease"
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     }
   ],
   "related_identifiers": [
@@ -71,7 +68,7 @@
     {
       "identifier": "10.1523/JNEUROSCI.0572-21.2022",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -117,5 +114,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4e7318bbd30813b3aee5f4c76d690eb6f2ebcf20275a88ddf984ea6e99929dd9"
+  "source_hash": "2c4853a2a48529a6b30fef145ce04e1b518012a911ae1d410be115aaffbb9b35"
 }
